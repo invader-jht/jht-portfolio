@@ -8,12 +8,12 @@ const PROFILE = {
     {
         name: "Discrete Mathmatics",
         issuer: "Saylor.org",
-        image: "certificates/certificate1.png"
+        image: "certificate1.png"
     },
     {
         name: "Computer Architecture",
         issuer: "Saylor.org",
-        image: "certificates/certificate2.png"
+        image: "certificate2.png"
     },
 ],
   github: "https://github.com/invader-jht",
